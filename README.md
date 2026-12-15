@@ -47,7 +47,6 @@
 <br>
 
 > Repositorio destinado al desarrollo de la actividad final de Programación Orientada a Objetos
-> "File Handling in Java with CRUD operations"
-> realizado con Java
+> "File Handling in Java with CRUD operations" realizado con Java 
 
 <br>
