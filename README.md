@@ -46,7 +46,7 @@
 
 <br>
 
-> Repositorio destinado al desarrollo de la actividad final de Programación Orientada a Objetos
+> Repositorio destinado al desarrollo de la actividad final de POO
 > "File Handling in Java with CRUD operations" realizado con Java 
 
 <br>
